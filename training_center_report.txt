@@ -1,0 +1,8 @@
+Total Students: 4
+Premium Count: 3
+Standard Count: 1
+Average Attendance: 42.5%
+Low Attendance Students:
+- anurag
+- narayan
+- sai gopal
